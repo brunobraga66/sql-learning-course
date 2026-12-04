@@ -41,7 +41,7 @@ Robotics and industrial automation inspire the exercises, from production dashbo
 Install [PostgreSQL](https://www.postgresql.org/download/) (version 15 or newer recommended for these exercises), [VS Code](https://code.visualstudio.com/), and optionally [DBeaver Community](https://dbeaver.io/). Use a disposable local database, never an industrial or production server.
 
 ```bash
-git clone https://github.com/brunoraga/sql-learning-course.git
+git clone https://github.com/brunobraga66/sql-learning-course.git
 cd sql-learning-course
 createdb sql_course
 psql -v ON_ERROR_STOP=1 -d sql_course -f setup/01_schema_and_seed.sql
@@ -169,18 +169,18 @@ Keep `exercises/` unchanged and write your code in the matching file under `solu
 
 ## 🌐 My learning series
 
-- [🐍 Python](https://github.com/brunoraga/python-learning-course)
-- [💜 C#](https://github.com/brunoraga/csharp-learning-course)
-- [🦀 Rust](https://github.com/brunoraga/rust-learning-course)
+- [🐍 Python](https://github.com/brunobraga66/python-learning-course)
+- [💜 C#](https://github.com/brunobraga66/csharp-learning-course)
+- [🦀 Rust](https://github.com/brunobraga66/rust-learning-course)
 - 🗃️ SQL — **You are here**
-- [🐘 PostgreSQL](https://github.com/brunoraga/postgresql-learning-course)
-- [🏭 Structured Text](https://github.com/brunoraga/structured-text-learning-course)
-- [🔌 C](https://github.com/brunoraga/c-learning-course)
-- [🧠 Algorithms & Data Structures](https://github.com/brunoraga/algorithms-and-data-structures-learning-course)
-- [⚙️ C++](https://github.com/brunoraga/cpp-learning-course)
-- [🐧 Linux & Bash](https://github.com/brunoraga/linux-bash-learning-course)
-- [🐳 Docker](https://github.com/brunoraga/docker-learning-course)
-- [🌿 Git & GitHub](https://github.com/brunoraga/git-learning-course)
+- [🐘 PostgreSQL](https://github.com/brunobraga66/postgresql-learning-course)
+- [🏭 Structured Text](https://github.com/brunobraga66/structured-text-learning-course)
+- [🔌 C](https://github.com/brunobraga66/c-learning-course)
+- [🧠 Algorithms & Data Structures](https://github.com/brunobraga66/algorithms-and-data-structures-learning-course)
+- [⚙️ C++](https://github.com/brunobraga66/cpp-learning-course)
+- [🐧 Linux & Bash](https://github.com/brunobraga66/linux-bash-learning-course)
+- [🐳 Docker](https://github.com/brunobraga66/docker-learning-course)
+- [🌿 Git & GitHub](https://github.com/brunobraga66/git-learning-course)
 
 ---
 
@@ -188,6 +188,6 @@ Keep `exercises/` unchanged and write your code in the matching file under `solu
 
 **Learn. Build. Test. Improve. Repeat.**
 
-A personal learning project by [@brunoraga](https://github.com/brunoraga).
+A personal learning project by [@brunobraga66](https://github.com/brunobraga66).
 
 </div>
