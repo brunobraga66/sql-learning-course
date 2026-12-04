@@ -8,7 +8,7 @@
 ![Exercises](https://img.shields.io/badge/Exercises-100-475569?style=for-the-badge)
 ![Modules](https://img.shields.io/badge/Modules-13-475569?style=for-the-badge)
 
-[🗺️ Roadmap](#-course-roadmap) · [💻 Getting started](#-getting-started) · [📂 Exercises](#-exercise-index)
+[📘 Workbook](./SQL_Practice_Workbook.pdf) · [🗺️ Roadmap](#-course-roadmap) · [💻 Getting started](#-getting-started) · [📂 Exercises](#-exercise-index)
 
 </div>
 
@@ -21,6 +21,10 @@ I want to become a better programmer by building things, not just reading about 
 My focus is transferable relational database fundamentals: queries, joins, data modelling, constraints and transactions. PostgreSQL is the practice engine; some examples use PostgreSQL syntax.
 
 Robotics and industrial automation inspire the exercises, from production dashboards to simulated alarm logs. All data is fictional; these are educational examples, not production systems.
+
+## 📘 Practice workbook
+
+[**Download the modern 100-exercise PDF workbook**](./SQL_Practice_Workbook.pdf) — 103 A4 pages in English, with a clickable module index, one exercise per page, hints and expected results where provided, space for tests and notes, 10 Full Projects, and a resource guide. Download the [repository ZIP](https://github.com/brunobraga66/sql-learning-course/archive/refs/heads/main.zip) to study offline with the supplied sample inputs.
 
 ## 🗺️ Course roadmap
 
