@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="340" viewBox="0 0 1080 340" role="img" aria-labelledby="title desc">
+<title id="title">SQL Learning Course</title><desc id="desc">Developer Learning Series, volume 06. 100 exercises, 13 modules, 10 full projects. Bruno Braga.</desc>
+<rect width="1080" height="340" rx="14" fill="#14273e"/><path d="M14 0H1066Q1080 0 1080 14V8H0V14Q0 0 14 0" fill="#167F81"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="44" y="46" font-size="15" font-weight="700" letter-spacing="2" fill="#c8d6e4">DEVELOPER LEARNING SERIES</text>
+<text x="1036" y="46" text-anchor="end" font-size="15" font-weight="700" fill="#ffd34e">VOLUME 06</text>
+<text x="44" y="136" font-size="53" font-weight="700" fill="#ffffff">SQL</text>
+<text x="44" y="192" font-size="20" fill="#c8d6e4">Relational databases, analytics and reporting</text>
+<rect x="734" y="73" width="302" height="116" rx="10" fill="#203b56"/><rect x="734" y="73" width="5" height="116" rx="2" fill="#167F81"/>
+<circle cx="758" cy="93" r="4" fill="#ffd34e"/><circle cx="771" cy="93" r="4" fill="#7595b0"/><circle cx="784" cy="93" r="4" fill="#c8d6e4"/>
+<path d="M752 106H1018" stroke="#4c647c"/>
+<g font-family="Consolas, Menlo, monospace" font-size="18"><text x="752" y="135" fill="#ffd34e">SELECT learn;</text><text x="752" y="163" fill="#c8d6e4">learn · build · test</text></g>
+<path d="M44 219H1036" stroke="#4c647c"/>
+<g fill="#ffd34e" font-size="38" font-weight="700"><text x="44" y="271">100</text><text x="292" y="271">13</text><text x="540" y="271">10</text><text x="788" y="271">103</text></g>
+<g fill="#c8d6e4" font-size="13" font-weight="700" letter-spacing="1"><text x="44" y="292">EXERCISES</text><text x="292" y="292">MODULES</text><text x="540" y="292">FULL PROJECTS</text><text x="788" y="292">PDF PAGES</text></g>
+<text x="44" y="323" font-size="12" fill="#c8d6e4">BRUNO BRAGA  /  @brunobraga66</text><text x="1036" y="323" text-anchor="end" font-size="12" fill="#c8d6e4">ENGLISH  ·  PRACTICE EDITION</text>
+</g></svg>
