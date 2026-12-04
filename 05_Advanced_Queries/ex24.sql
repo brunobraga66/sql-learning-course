@@ -1,0 +1,11 @@
+-- Exercise 24 — Correlated subquery
+--
+-- Find machines with at least one unresolved alarm.
+--
+-- EXPECTED RESULT
+-- Machine A, Machine B
+--
+-- HINT
+-- EXISTS
+--
+-- Write your solution below. Use only a disposable local practice database.

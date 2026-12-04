@@ -1,0 +1,11 @@
+-- Exercise 25 — Common table expression
+--
+-- Calculate totals per machine in a CTE and select totals above 150.
+--
+-- EXPECTED RESULT
+-- 1:155; 3:185
+--
+-- HINT
+-- WITH
+--
+-- Write your solution below. Use only a disposable local practice database.

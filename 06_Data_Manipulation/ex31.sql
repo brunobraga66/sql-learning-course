@@ -1,0 +1,11 @@
+-- Exercise 31 — Insert from query
+--
+-- Create a temporary table high_output(log_id integer, parts integer) and insert logs with parts >= 80.
+--
+-- EXPECTED RESULT
+-- 3 rows: 1, 4, 6
+--
+-- HINT
+-- INSERT INTO ... SELECT
+--
+-- Write your solution below. Use only a disposable local practice database.

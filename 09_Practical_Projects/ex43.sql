@@ -1,0 +1,11 @@
+-- Exercise 43 — Shift report
+--
+-- Report production per date and operator; sort date and operator name.
+--
+-- EXPECTED RESULT
+-- 2026-01-05 Alex: 140; Sam: 90; 2026-01-06 Alex: 75; Sam: 145
+--
+-- HINT
+-- JOIN; GROUP BY
+--
+-- Write your solution below. Use only a disposable local practice database.

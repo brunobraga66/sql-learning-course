@@ -1,0 +1,11 @@
+-- Exercise 32 — Create a table
+--
+-- Create a temporary spare_parts table with integer primary key and non-null name.
+--
+-- EXPECTED RESULT
+-- Duplicate IDs rejected
+--
+-- HINT
+-- CREATE TEMP TABLE; PRIMARY KEY
+--
+-- Write your solution below. Use only a disposable local practice database.

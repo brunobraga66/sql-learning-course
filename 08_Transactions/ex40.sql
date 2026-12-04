@@ -1,0 +1,11 @@
+-- Exercise 40 — Views
+--
+-- Create a temporary view of production joined with machine names. Query total parts by name.
+--
+-- EXPECTED RESULT
+-- Machine A 155; B 110; C 185
+--
+-- HINT
+-- CREATE TEMP VIEW
+--
+-- Write your solution below. Use only a disposable local practice database.

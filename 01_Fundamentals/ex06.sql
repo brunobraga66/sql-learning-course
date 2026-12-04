@@ -1,0 +1,11 @@
+-- Exercise 06 — Distinct values
+--
+-- List distinct production dates in ascending order.
+--
+-- EXPECTED RESULT
+-- 2026-01-05; 2026-01-06
+--
+-- HINT
+-- DISTINCT; ORDER BY
+--
+-- Write your solution below. Use only a disposable local practice database.

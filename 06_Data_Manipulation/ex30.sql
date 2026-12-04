@@ -1,0 +1,11 @@
+-- Exercise 30 — Delete records
+--
+-- In a transaction delete resolved alarms only and verify before rollback.
+--
+-- EXPECTED RESULT
+-- 2 remaining; 3 after rollback
+--
+-- HINT
+-- DELETE with IS NOT NULL
+--
+-- Write your solution below. Use only a disposable local practice database.

@@ -1,0 +1,11 @@
+-- Exercise 21 — Multiple joins
+--
+-- Join production logs, machines and operators; return log ID and both names.
+--
+-- EXPECTED RESULT
+-- 6 rows; log 1: Machine A, Alex
+--
+-- HINT
+-- Two JOIN clauses
+--
+-- Write your solution below. Use only a disposable local practice database.

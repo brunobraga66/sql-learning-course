@@ -1,0 +1,11 @@
+-- Exercise 17 — Inner join
+--
+-- Show each production log with its machine name.
+--
+-- EXPECTED RESULT
+-- 6 rows
+--
+-- HINT
+-- INNER JOIN on machine_id
+--
+-- Write your solution below. Use only a disposable local practice database.

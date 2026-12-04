@@ -1,0 +1,11 @@
+-- Exercise 02 — Read a table
+--
+-- Return every column of machines ordered by machine_id.
+--
+-- EXPECTED RESULT
+-- 3 rows: Machine A, Machine B, Machine C
+--
+-- HINT
+-- SELECT *; ORDER BY
+--
+-- Write your solution below. Use only a disposable local practice database.

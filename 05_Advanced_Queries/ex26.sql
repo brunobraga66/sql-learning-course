@@ -1,0 +1,11 @@
+-- Exercise 26 — Ranking
+--
+-- Rank logs by parts descending, breaking ties by log_id.
+--
+-- EXPECTED RESULT
+-- log 6 ranks first
+--
+-- HINT
+-- ROW_NUMBER() OVER
+--
+-- Write your solution below. Use only a disposable local practice database.

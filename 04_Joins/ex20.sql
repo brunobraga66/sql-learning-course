@@ -1,0 +1,11 @@
+-- Exercise 20 — Full outer join
+--
+-- Compare machine names against planned_machine_names, retaining unmatched rows.
+--
+-- EXPECTED RESULT
+-- Machine C only actual; Machine D only planned
+--
+-- HINT
+-- FULL OUTER JOIN
+--
+-- Write your solution below. Use only a disposable local practice database.

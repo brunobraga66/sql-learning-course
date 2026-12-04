@@ -1,0 +1,11 @@
+-- Exercise 36 — Normalize data
+--
+-- Design three tables for fictional products, orders and order items, eliminating repeating product details. Use temporary tables and keys.
+--
+-- EXPECTED RESULT
+-- One order can contain multiple products
+--
+-- HINT
+-- Primary and foreign keys; 1NF–3NF
+--
+-- Write your solution below. Use only a disposable local practice database.

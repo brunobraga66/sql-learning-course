@@ -1,0 +1,11 @@
+-- Exercise 39 — Savepoints
+--
+-- Insert two rows into a temporary table separated by a savepoint; roll back only second insert.
+--
+-- EXPECTED RESULT
+-- First row remains
+--
+-- HINT
+-- ROLLBACK TO SAVEPOINT
+--
+-- Write your solution below. Use only a disposable local practice database.

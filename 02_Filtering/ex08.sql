@@ -1,0 +1,11 @@
+-- Exercise 08 — Combined conditions
+--
+-- Select production rows with parts >= 75 and defects <= 2, ordered by log_id.
+--
+-- EXPECTED RESULT
+-- log_id 1, 4, 5
+--
+-- HINT
+-- AND
+--
+-- Write your solution below. Use only a disposable local practice database.

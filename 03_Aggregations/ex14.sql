@@ -1,0 +1,11 @@
+-- Exercise 14 — Average and extremes
+--
+-- Find average, minimum and maximum parts per record.
+--
+-- EXPECTED RESULT
+-- 75; 50; 95
+--
+-- HINT
+-- AVG, MIN, MAX
+--
+-- Write your solution below. Use only a disposable local practice database.

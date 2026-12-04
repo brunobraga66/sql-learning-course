@@ -1,0 +1,11 @@
+-- Exercise 07 — Basic filtering
+--
+-- Select machines with cycle_seconds below 60.
+--
+-- EXPECTED RESULT
+-- Machine A, Machine C
+--
+-- HINT
+-- WHERE
+--
+-- Write your solution below. Use only a disposable local practice database.

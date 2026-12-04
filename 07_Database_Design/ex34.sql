@@ -1,0 +1,11 @@
+-- Exercise 34 — Check constraints
+--
+-- Create temporary stock with quantity >= 0 and test negative quantity inside a transaction with savepoint.
+--
+-- EXPECTED RESULT
+-- Negative quantity rejected
+--
+-- HINT
+-- CHECK
+--
+-- Write your solution below. Use only a disposable local practice database.

@@ -1,0 +1,11 @@
+-- Exercise 10 — Membership
+--
+-- Find machines with IDs 1 or 3.
+--
+-- EXPECTED RESULT
+-- Machine A, Machine C
+--
+-- HINT
+-- IN
+--
+-- Write your solution below. Use only a disposable local practice database.

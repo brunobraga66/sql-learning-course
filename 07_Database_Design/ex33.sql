@@ -1,0 +1,11 @@
+-- Exercise 33 — Foreign keys
+--
+-- In a transaction create sql_lab.work_orders referencing machines; test an invalid machine_id using a savepoint; roll back.
+--
+-- EXPECTED RESULT
+-- Invalid reference rejected
+--
+-- HINT
+-- FOREIGN KEY; SAVEPOINT
+--
+-- Write your solution below. Use only a disposable local practice database.

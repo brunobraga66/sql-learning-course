@@ -1,0 +1,11 @@
+-- Exercise 12 — Count rows
+--
+-- Count production records.
+--
+-- EXPECTED RESULT
+-- 6
+--
+-- HINT
+-- COUNT(*)
+--
+-- Write your solution below. Use only a disposable local practice database.

@@ -1,0 +1,11 @@
+-- Exercise 41 — Production dashboard
+--
+-- Produce one row per machine with total parts, defects, good parts and defect percentage.
+--
+-- EXPECTED RESULT
+-- Machine A: 155, 3, 152, 1.94%
+--
+-- HINT
+-- JOIN; SUM; NULLIF; ROUND
+--
+-- Write your solution below. Use only a disposable local practice database.
