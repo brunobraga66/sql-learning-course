@@ -1,0 +1,10 @@
+-- Exercise 68 — Three-valued logic
+--
+-- Demonstrate why NULL comparisons need IS NULL.
+--
+-- HINT / VALIDATION
+-- VALUES.
+--
+-- Use only a disposable local practice database. Use temporary tables or dedicated lab objects; never modify seed data permanently.
+-- Run file imports from repository root with psql \copy; record psql/shell commands as comments if required.
+-- Write your solution here.

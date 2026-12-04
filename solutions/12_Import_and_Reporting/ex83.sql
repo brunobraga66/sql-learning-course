@@ -1,0 +1,10 @@
+-- Exercise 83 — Rejected data
+--
+-- Return rejected source line and reason from invalid fixture.
+--
+-- HINT / VALIDATION
+-- Row identifier.
+--
+-- Use only a disposable local practice database. Use temporary tables or dedicated lab objects; never modify seed data permanently.
+-- Run file imports from repository root with psql \copy; record psql/shell commands as comments if required.
+-- Write your solution here.

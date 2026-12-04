@@ -1,0 +1,10 @@
+-- Exercise 87 — Alarm import
+--
+-- Import resources/alarms.csv; count active alarms2.
+--
+-- HINT / VALIDATION
+-- Empty resolved timestamp as NULL.
+--
+-- Use only a disposable local practice database. Use temporary tables or dedicated lab objects; never modify seed data permanently.
+-- Run file imports from repository root with psql \copy; record psql/shell commands as comments if required.
+-- Write your solution here.

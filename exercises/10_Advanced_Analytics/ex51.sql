@@ -1,0 +1,10 @@
+-- Exercise 51 — Lag
+--
+-- Compare each machine's second log to first by date and log_id.
+--
+-- HINT / VALIDATION
+-- LAG; A −5 B −10 C +5.
+--
+-- Use only a disposable local practice database. Use temporary tables or dedicated lab objects; never modify seed data permanently.
+-- Run file imports from repository root with psql \copy; record psql/shell commands as comments if required.
+-- Write your solution here.

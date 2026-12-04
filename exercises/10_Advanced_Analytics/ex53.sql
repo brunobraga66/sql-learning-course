@@ -1,0 +1,10 @@
+-- Exercise 53 — Moving average
+--
+-- Compute rolling two-record average per machine; A second77.5.
+--
+-- HINT / VALIDATION
+-- ROWS frame.
+--
+-- Use only a disposable local practice database. Use temporary tables or dedicated lab objects; never modify seed data permanently.
+-- Run file imports from repository root with psql \copy; record psql/shell commands as comments if required.
+-- Write your solution here.

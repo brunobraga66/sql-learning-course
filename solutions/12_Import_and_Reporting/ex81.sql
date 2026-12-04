@@ -1,0 +1,10 @@
+-- Exercise 81 — CSV validation
+--
+-- Import resources/invalid_production.csv as text and identify three invalid rows.
+--
+-- HINT / VALIDATION
+-- Validate before casting.
+--
+-- Use only a disposable local practice database. Use temporary tables or dedicated lab objects; never modify seed data permanently.
+-- Run file imports from repository root with psql \copy; record psql/shell commands as comments if required.
+-- Write your solution here.

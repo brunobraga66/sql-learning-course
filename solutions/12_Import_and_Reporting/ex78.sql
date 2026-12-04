@@ -1,0 +1,10 @@
+-- Exercise 78 — CSV total
+--
+-- Aggregate staging production; 450 parts and13 defects.
+--
+-- HINT / VALIDATION
+-- SUM.
+--
+-- Use only a disposable local practice database. Use temporary tables or dedicated lab objects; never modify seed data permanently.
+-- Run file imports from repository root with psql \copy; record psql/shell commands as comments if required.
+-- Write your solution here.

@@ -1,0 +1,10 @@
+-- Exercise 88 — Export report
+--
+-- Export imported machine totals to a new CSV using psql copy.
+--
+-- HINT / VALIDATION
+-- Do not overwrite resources.
+--
+-- Use only a disposable local practice database. Use temporary tables or dedicated lab objects; never modify seed data permanently.
+-- Run file imports from repository root with psql \copy; record psql/shell commands as comments if required.
+-- Write your solution here.

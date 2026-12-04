@@ -1,0 +1,10 @@
+-- Exercise 85 — Inventory import
+--
+-- Load resources/inventory.csv and calculate value4750 cents.
+--
+-- HINT / VALIDATION
+-- Integer cents.
+--
+-- Use only a disposable local practice database. Use temporary tables or dedicated lab objects; never modify seed data permanently.
+-- Run file imports from repository root with psql \copy; record psql/shell commands as comments if required.
+-- Write your solution here.

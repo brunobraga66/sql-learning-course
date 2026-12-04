@@ -1,0 +1,10 @@
+-- Exercise 98 — Schema design
+--
+-- Build temporary order/product/order-item schema with keys and integrity tests.
+--
+-- HINT / VALIDATION
+-- Demonstrate one-to-many and duplicate rejection.
+--
+-- Use only a disposable local practice database. Use temporary tables or dedicated lab objects; never modify seed data permanently.
+-- Run file imports from repository root with psql \copy; record psql/shell commands as comments if required.
+-- Write your solution here.

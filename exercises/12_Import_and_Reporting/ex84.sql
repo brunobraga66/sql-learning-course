@@ -1,0 +1,10 @@
+-- Exercise 84 — Join imports
+--
+-- Join imported production and machines by ID; display names and totals.
+--
+-- HINT / VALIDATION
+-- Check orphans.
+--
+-- Use only a disposable local practice database. Use temporary tables or dedicated lab objects; never modify seed data permanently.
+-- Run file imports from repository root with psql \copy; record psql/shell commands as comments if required.
+-- Write your solution here.

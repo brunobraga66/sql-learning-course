@@ -1,0 +1,4 @@
+alarm_id,machine_id,code,resolved_at
+1,1,E01,
+2,1,E02,2026-01-05 12:00:00
+3,2,E03,

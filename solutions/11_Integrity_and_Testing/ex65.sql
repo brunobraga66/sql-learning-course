@@ -1,0 +1,10 @@
+-- Exercise 65 — Composite key
+--
+-- Enforce unique machine/date combination in temporary table.
+--
+-- HINT / VALIDATION
+-- Primary key.
+--
+-- Use only a disposable local practice database. Use temporary tables or dedicated lab objects; never modify seed data permanently.
+-- Run file imports from repository root with psql \copy; record psql/shell commands as comments if required.
+-- Write your solution here.

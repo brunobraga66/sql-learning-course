@@ -1,0 +1,10 @@
+-- Exercise 91 — Production dashboard
+--
+-- Build SQL report suite from resources/production.csv and resources/machines.csv; load staging, validate, group and export.
+--
+-- HINT / VALIDATION
+-- 450 parts,437 good; deliver SQL scripts and README.
+--
+-- Use only a disposable local practice database. Use temporary tables or dedicated lab objects; never modify seed data permanently.
+-- Run file imports from repository root with psql \copy; record psql/shell commands as comments if required.
+-- Write your solution here.

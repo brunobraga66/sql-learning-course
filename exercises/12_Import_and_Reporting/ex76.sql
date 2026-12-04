@@ -1,0 +1,10 @@
+-- Exercise 76 — CSV staging
+--
+-- Import resources/production.csv into temporary staging table with psql copy; six rows.
+--
+-- HINT / VALIDATION
+-- Use explicit columns; read from repo root.
+--
+-- Use only a disposable local practice database. Use temporary tables or dedicated lab objects; never modify seed data permanently.
+-- Run file imports from repository root with psql \copy; record psql/shell commands as comments if required.
+-- Write your solution here.

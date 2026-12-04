@@ -1,0 +1,10 @@
+-- Exercise 50 — Ties
+--
+-- Rank synthetic scores 90,90,80 using RANK and DENSE_RANK.
+--
+-- HINT / VALIDATION
+-- Ranks 1,1,3 and 1,1,2.
+--
+-- Use only a disposable local practice database. Use temporary tables or dedicated lab objects; never modify seed data permanently.
+-- Run file imports from repository root with psql \copy; record psql/shell commands as comments if required.
+-- Write your solution here.

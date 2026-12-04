@@ -1,0 +1,10 @@
+-- Exercise 79 — Group CSV
+--
+-- Return staging totals by machine ID; 1=155 2=110 3=185.
+--
+-- HINT / VALIDATION
+-- GROUP BY.
+--
+-- Use only a disposable local practice database. Use temporary tables or dedicated lab objects; never modify seed data permanently.
+-- Run file imports from repository root with psql \copy; record psql/shell commands as comments if required.
+-- Write your solution here.

@@ -1,0 +1,10 @@
+-- Exercise 94 — Alarm dashboard
+--
+-- Build alarm report using resources/alarms.csv; include zero-alarm machines and unresolved counts.
+--
+-- HINT / VALIDATION
+-- A2/1 B1/1 C0/0.
+--
+-- Use only a disposable local practice database. Use temporary tables or dedicated lab objects; never modify seed data permanently.
+-- Run file imports from repository root with psql \copy; record psql/shell commands as comments if required.
+-- Write your solution here.

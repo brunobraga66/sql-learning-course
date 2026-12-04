@@ -1,0 +1,10 @@
+-- Exercise 97 — Data import pipeline
+--
+-- Stage resources/invalid_production.csv as text; validate, separate accepted/rejected, load and report.
+--
+-- HINT / VALIDATION
+-- 1 accepted3 rejected; no source changes.
+--
+-- Use only a disposable local practice database. Use temporary tables or dedicated lab objects; never modify seed data permanently.
+-- Run file imports from repository root with psql \copy; record psql/shell commands as comments if required.
+-- Write your solution here.

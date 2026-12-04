@@ -1,0 +1,10 @@
+-- Exercise 54 — Running share
+--
+-- Return cumulative production by log_id as percentage of450.
+--
+-- HINT / VALIDATION
+-- Window sum.
+--
+-- Use only a disposable local practice database. Use temporary tables or dedicated lab objects; never modify seed data permanently.
+-- Run file imports from repository root with psql \copy; record psql/shell commands as comments if required.
+-- Write your solution here.

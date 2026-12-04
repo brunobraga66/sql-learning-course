@@ -1,0 +1,10 @@
+-- Exercise 92 — Quality analytics
+--
+-- Build reporting views on seed data with rate, threshold parameters and daily trend.
+--
+-- HINT / VALIDATION
+-- A1.94%, B3.64%, C3.24%; handle zero.
+--
+-- Use only a disposable local practice database. Use temporary tables or dedicated lab objects; never modify seed data permanently.
+-- Run file imports from repository root with psql \copy; record psql/shell commands as comments if required.
+-- Write your solution here.

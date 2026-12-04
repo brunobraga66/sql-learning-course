@@ -1,0 +1,10 @@
+-- Exercise 48 — Daily target
+--
+-- Compare daily production to target225; Jan5 +5 Jan6 −5.
+--
+-- HINT / VALIDATION
+-- CTE and CASE.
+--
+-- Use only a disposable local practice database. Use temporary tables or dedicated lab objects; never modify seed data permanently.
+-- Run file imports from repository root with psql \copy; record psql/shell commands as comments if required.
+-- Write your solution here.

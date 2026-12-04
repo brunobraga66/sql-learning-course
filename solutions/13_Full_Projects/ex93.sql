@@ -1,0 +1,10 @@
+-- Exercise 93 — Inventory database
+--
+-- Design normalized tables and CRUD transactions using resources/inventory.csv.
+--
+-- HINT / VALIDATION
+-- 4750 cents initially; constraints tested.
+--
+-- Use only a disposable local practice database. Use temporary tables or dedicated lab objects; never modify seed data permanently.
+-- Run file imports from repository root with psql \copy; record psql/shell commands as comments if required.
+-- Write your solution here.

@@ -1,0 +1,10 @@
+-- Exercise 100 — Engineering reporting suite
+--
+-- Combine production, quality, inventory and alarms from provided resources; documented setup, queries, exports and validation.
+--
+-- HINT / VALIDATION
+-- 450 parts, 13 defects, 4750 cents; disposable local database.
+--
+-- Use only a disposable local practice database. Use temporary tables or dedicated lab objects; never modify seed data permanently.
+-- Run file imports from repository root with psql \copy; record psql/shell commands as comments if required.
+-- Write your solution here.
