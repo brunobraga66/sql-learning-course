@@ -1,0 +1,11 @@
+-- Exercise 05 — Calculated columns
+--
+-- Calculate theoretical parts per hour using 3600.0 / cycle_seconds.
+--
+-- EXPECTED RESULT
+-- Machine A 80; Machine B 60; Machine C 120
+--
+-- HINT
+-- Arithmetic expression
+--
+-- Write your solution below. Use only a disposable local practice database.

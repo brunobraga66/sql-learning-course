@@ -1,0 +1,11 @@
+-- Exercise 23 — Scalar subquery
+--
+-- Return logs with parts greater than overall average.
+--
+-- EXPECTED RESULT
+-- log_id 1, 4, 6
+--
+-- HINT
+-- Subquery with AVG
+--
+-- Write your solution below. Use only a disposable local practice database.

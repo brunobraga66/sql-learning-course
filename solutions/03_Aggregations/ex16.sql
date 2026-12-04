@@ -1,0 +1,11 @@
+-- Exercise 16 — Filter groups
+--
+-- Return machine IDs with total production above 150.
+--
+-- EXPECTED RESULT
+-- 1, 3
+--
+-- HINT
+-- HAVING
+--
+-- Write your solution below. Use only a disposable local practice database.

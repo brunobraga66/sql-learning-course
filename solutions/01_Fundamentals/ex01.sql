@@ -1,0 +1,11 @@
+-- Exercise 01 — First SELECT
+--
+-- Return the literal text Hello, SQL! as message.
+--
+-- EXPECTED RESULT
+-- message = Hello, SQL!
+--
+-- HINT
+-- SELECT literal AS alias
+--
+-- Write your solution below. Use only a disposable local practice database.

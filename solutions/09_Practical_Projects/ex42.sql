@@ -1,0 +1,11 @@
+-- Exercise 42 — Alarm dashboard
+--
+-- Report total and unresolved alarms per machine including machines without alarms.
+--
+-- EXPECTED RESULT
+-- A 2/1; B 1/1; C 0/0
+--
+-- HINT
+-- LEFT JOIN; COUNT; CASE
+--
+-- Write your solution below. Use only a disposable local practice database.

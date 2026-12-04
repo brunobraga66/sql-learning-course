@@ -1,0 +1,11 @@
+-- Exercise 15 — Group by machine
+--
+-- Return total parts per machine_id.
+--
+-- EXPECTED RESULT
+-- 1:155; 2:110; 3:185
+--
+-- HINT
+-- GROUP BY
+--
+-- Write your solution below. Use only a disposable local practice database.

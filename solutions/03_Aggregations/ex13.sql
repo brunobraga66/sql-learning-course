@@ -1,0 +1,11 @@
+-- Exercise 13 — Sum production
+--
+-- Compute total parts produced.
+--
+-- EXPECTED RESULT
+-- 450
+--
+-- HINT
+-- SUM
+--
+-- Write your solution below. Use only a disposable local practice database.

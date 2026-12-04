@@ -1,0 +1,11 @@
+-- Exercise 03 — Choose columns
+--
+-- Return machine name and cycle_seconds, ordered by machine_id.
+--
+-- EXPECTED RESULT
+-- Machine A | 45; Machine B | 60; Machine C | 30
+--
+-- HINT
+-- SELECT named columns
+--
+-- Write your solution below. Use only a disposable local practice database.

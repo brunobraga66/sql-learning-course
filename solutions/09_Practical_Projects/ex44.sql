@@ -1,0 +1,11 @@
+-- Exercise 44 — Industrial database project
+--
+-- Design temporary tables for maintenance technicians, machines and maintenance jobs; insert sample data and write a report of open jobs per machine.
+--
+-- EXPECTED RESULT
+-- Report includes machines with zero open jobs
+--
+-- HINT
+-- Keys, constraints, joins, aggregates
+--
+-- Write your solution below. Use only a disposable local practice database.

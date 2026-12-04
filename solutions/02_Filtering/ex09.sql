@@ -1,0 +1,11 @@
+-- Exercise 09 — Ranges
+--
+-- Select production rows with parts between 60 and 80 inclusive.
+--
+-- EXPECTED RESULT
+-- log_id 1, 2, 5
+--
+-- HINT
+-- BETWEEN
+--
+-- Write your solution below. Use only a disposable local practice database.

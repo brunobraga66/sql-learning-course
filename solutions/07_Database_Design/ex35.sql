@@ -1,0 +1,11 @@
+-- Exercise 35 — Unique constraints
+--
+-- Create temporary serials with a non-null unique serial_number. Test duplicates using savepoints.
+--
+-- EXPECTED RESULT
+-- Duplicate rejected
+--
+-- HINT
+-- UNIQUE
+--
+-- Write your solution below. Use only a disposable local practice database.

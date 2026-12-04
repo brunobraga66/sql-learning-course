@@ -1,0 +1,11 @@
+-- Exercise 19 — Right join
+--
+-- Use RIGHT JOIN from alarms to machines to preserve every machine.
+--
+-- EXPECTED RESULT
+-- Machine C has NULL alarm
+--
+-- HINT
+-- RIGHT JOIN
+--
+-- Write your solution below. Use only a disposable local practice database.

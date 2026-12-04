@@ -1,0 +1,11 @@
+-- Exercise 29 — Update records
+--
+-- In a transaction change Machine A cycle time to 40; verify then roll back.
+--
+-- EXPECTED RESULT
+-- 40 before rollback; 45 after
+--
+-- HINT
+-- UPDATE with WHERE
+--
+-- Write your solution below. Use only a disposable local practice database.

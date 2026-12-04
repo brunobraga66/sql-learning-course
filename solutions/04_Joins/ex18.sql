@@ -1,0 +1,11 @@
+-- Exercise 18 — Left join
+--
+-- Show all machines and their alarms, keeping machines with none.
+--
+-- EXPECTED RESULT
+-- Machine C has NULL alarm
+--
+-- HINT
+-- LEFT JOIN
+--
+-- Write your solution below. Use only a disposable local practice database.

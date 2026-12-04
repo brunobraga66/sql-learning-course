@@ -1,0 +1,11 @@
+-- Exercise 27 — Running total
+--
+-- Compute cumulative parts per machine ordered by log_id.
+--
+-- EXPECTED RESULT
+-- Machine A: 80, 155
+--
+-- HINT
+-- SUM() OVER with ROWS
+--
+-- Write your solution below. Use only a disposable local practice database.

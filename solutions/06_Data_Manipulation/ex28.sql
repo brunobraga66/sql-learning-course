@@ -1,0 +1,11 @@
+-- Exercise 28 — Insert records
+--
+-- Inside a transaction insert Machine D with ID 4 and cycle 40, verify, then roll back.
+--
+-- EXPECTED RESULT
+-- 4 machines before rollback; 3 after
+--
+-- HINT
+-- BEGIN; INSERT; ROLLBACK
+--
+-- Write your solution below. Use only a disposable local practice database.

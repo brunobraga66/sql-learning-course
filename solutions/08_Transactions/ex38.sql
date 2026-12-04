@@ -1,0 +1,11 @@
+-- Exercise 38 — Commit
+--
+-- Create a temporary table, insert a row in a transaction and commit. Query in same session.
+--
+-- EXPECTED RESULT
+-- Row remains after commit
+--
+-- HINT
+-- COMMIT
+--
+-- Write your solution below. Use only a disposable local practice database.

@@ -1,0 +1,11 @@
+-- Exercise 37 — Rollback
+--
+-- Update a machine in a transaction and roll back.
+--
+-- EXPECTED RESULT
+-- Original value restored
+--
+-- HINT
+-- BEGIN; ROLLBACK
+--
+-- Write your solution below. Use only a disposable local practice database.

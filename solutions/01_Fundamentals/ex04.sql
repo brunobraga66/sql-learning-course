@@ -1,0 +1,11 @@
+-- Exercise 04 — Column aliases
+--
+-- Rename name to machine_name and cycle_seconds to seconds_per_part.
+--
+-- EXPECTED RESULT
+-- Machine A | 45
+--
+-- HINT
+-- AS
+--
+-- Write your solution below. Use only a disposable local practice database.

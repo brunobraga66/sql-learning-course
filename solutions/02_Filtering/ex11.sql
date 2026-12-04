@@ -1,0 +1,11 @@
+-- Exercise 11 — Pattern and NULL
+--
+-- Find alarms whose code starts with E and whose resolved_at is NULL.
+--
+-- EXPECTED RESULT
+-- alarm_id 1, 3
+--
+-- HINT
+-- LIKE; IS NULL
+--
+-- Write your solution below. Use only a disposable local practice database.

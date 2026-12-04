@@ -1,0 +1,11 @@
+-- Exercise 22 — Self join
+--
+-- Find unique pairs of machines where the first is faster than the second.
+--
+-- EXPECTED RESULT
+-- 3 pairs
+--
+-- HINT
+-- Join machines to itself; compare cycle_seconds
+--
+-- Write your solution below. Use only a disposable local practice database.
